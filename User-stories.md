@@ -28,7 +28,7 @@ So that I can see the percentage of the mood each month.
 - [ ] When I select on the percentage mood menu it will show the percentage of mood each month.
 - [ ] The percentage of mood each month must be all correct.
 
-##4. Add a diary
+## 4. Add a diary
 
 As a person who like to write diary,
 I want to write stories and describe my feelings each day. So that I can come back and read my stories and my feelings on that particular day.
