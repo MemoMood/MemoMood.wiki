@@ -16,3 +16,12 @@ So that I can see the history of my mood.
 
 **Acceptance Criteria:**  
 - [ ] When I select the history menu it must show all the moods that were chosen.
+
+## 3. Show percentage of mood
+
+As a person that wants to know their overall mood,
+I want to see the percentage of the mood in each month which I have selected from the past up until now. So that I can see the percentage of the mood in each month.
+
+**Acceptance Criteria:**
+- [ ] When I select on the 
+
