@@ -1,3 +1,1 @@
-Welcome to the MemoMood wiki!
-
-[[User stories]]
+Welcome to the MemoMood user stories
