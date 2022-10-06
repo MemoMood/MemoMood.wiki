@@ -1,5 +1,6 @@
 ## 2. History menu
-```As a person who likes to keep memories,
+```
+As a person who likes to keep memories,
 I want to see what my mood in the past 
 So that I can see the history of my mood.
 ```
