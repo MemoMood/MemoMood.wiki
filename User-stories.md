@@ -23,5 +23,11 @@ As a person that wants to know their overall mood,
 I want to see the percentage of the mood in each month which I have selected from the past up until now. So that I can see the percentage of the mood in each month.
 ```
 **Acceptance Criteria:**
-- [ ] When I select on the 
+- [ ] When I select on the ## 3. Show percentage of mood
+
+As a person that wants to know their overall mood,
+I want to see the percentage of the mood in each month which I have selected from the past up until now. So that I can see the percentage of the mood in each month.
+
+**Acceptance Criteria:**
+- [ ] When I select on the percentage mood menu it will show the percentage of mood in each month.
 
