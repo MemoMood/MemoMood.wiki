@@ -11,7 +11,7 @@ So I can look back on it later.
 ## 2. History menu
 
 As a person who likes to keep memories,
-I want to see what my mood in the past. 
+I want to see what my mood was in the past. 
 So that I can see the history of my mood.
 
 **Acceptance Criteria:**  
