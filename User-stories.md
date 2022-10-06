@@ -26,7 +26,7 @@ So that I can see the percentage of the mood each month.
 
 **Acceptance Criteria:**
 - [ ] When I select on the percentage mood menu it will show the percentage of mood each month.
-- [ ] The percentage of mood each month must be all correct.
+- [ ] The percentage of mood each month must be correctly calculated.
 
 ## 4. Add a diary
 
