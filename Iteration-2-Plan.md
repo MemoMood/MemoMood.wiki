@@ -1,8 +1,8 @@
 ## Goal
-This iteration's goal is to implement a base for the web application, start a Django project and create navigation between pages (add HomePage and add all mood page). 
+This iteration's goal is to implement a base for the web application, start a Django project and create navigation between pages (add homepage and add all mood page). 
 
 ## Features
-1. 
+1. Users can navigate through from the homepage to all mood page.
 
 ## Milestone
 1. The application can be run and have good navigation between pages.
