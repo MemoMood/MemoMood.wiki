@@ -9,7 +9,11 @@ This iteration's goal is to implement a base for the web application, start a Dj
 
 ## Tasks
 All tasks should be recorded on [Project Board for Iteration 2](https://github.com/orgs/MemoMood/projects/2/views/2). 
-1. 
+1. Create a Django project.
+2. Create a mood app.
+3. Create homepage.
+4. Create all mood page.
+5. Create navigation between homepage and all mood page.
 
 ## Evaluation Criteria
 1. 
