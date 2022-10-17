@@ -1,15 +1,15 @@
 ## Goal
-
+This iteration's goal is to implement a base for the web application, start a Django project and create navigation between pages (add HomePage and add all mood page). 
 
 ## Features
 1. 
 
 ## Milestone
-1. 
+1. The application can be run and have good navigation between pages.
 
 ## Tasks
-All tasks should be recorded on [Project Board for Iteration 2](https://github.com/orgs/MemoMood/projects/2/views/2).
-1.
+All tasks should be recorded on [Project Board for Iteration 2](https://github.com/orgs/MemoMood/projects/2/views/2). 
+1. 
 
 ## Evaluation Criteria
 1. 
