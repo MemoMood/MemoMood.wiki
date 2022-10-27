@@ -5,3 +5,6 @@
 # 2. Users Privacy
 * Since our project relates to personal mental health such as personal memories and personal moods. These personal data should not be leaked to another person
 * Admin should not be able to access the user's personal data unless the user authorizes.
+
+## Way we manage our risk
+To be add...
