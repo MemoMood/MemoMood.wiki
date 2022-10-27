@@ -16,7 +16,8 @@ All tasks should be recorded on [Project Board for Iteration 2](https://github.c
 4. Create navigation between homepage and record page.
 
 ## Evaluation Criteria
-1. 
+1. Django project is start working smoothly
+2. Good navigation between page
 
 ## Retrospective
 Since it is our first iteration to do as a team, we have problem with communication.
