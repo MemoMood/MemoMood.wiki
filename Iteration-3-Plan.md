@@ -2,7 +2,9 @@
 This iteration's goal is to implement a base for the web application, start a Django project and create navigation between pages.
 
 ## Features
-1. 
+1. User can set mood factor.
+   1. test
+
 
 ## Milestone
 1. 
