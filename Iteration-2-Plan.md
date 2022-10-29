@@ -20,4 +20,4 @@ All tasks should be recorded on [Project Board for Iteration 2](https://github.c
 2. Good navigation between page
 
 ## Retrospective
-Since it is our first iteration to do as a team, we have problem with communication.
+Since it is our first iteration to do as a team, we have problem with communication and workflow.
