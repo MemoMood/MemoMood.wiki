@@ -11,11 +11,12 @@ This iteration's goal is to implement a base for the web application, start a Dj
 
 ## Tasks
 All tasks should be recorded on [Project Board for Iteration 3](https://github.com/orgs/MemoMood/projects/2/views/3). 
-1. 
+1. Implemented Mood model.
+2. Implemented Diary model.
 
 
 ## Evaluation Criteria
-1. 
+1. Diary can keep data that the user inputs.
 
 ## Retrospective
 
