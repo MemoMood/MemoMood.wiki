@@ -2,7 +2,7 @@ Welcome to the MemoMood wiki!
 
 ## Project Documentation
 [[User stories]]  
-[[Development plan]]
+[[Development plan]]  
 [[Risk]]  
 
 ## Iteration Plan
