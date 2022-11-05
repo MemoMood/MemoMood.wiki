@@ -1,5 +1,6 @@
 ## Goal
-This iteration's goal is to brainstorm and create prototype of a web application that user can keep their memories and mood. Then, we aim to finish project proposal which containing important information about our project.
+In this iteration's we are going to brainstorm and create prototype of a web application that user can keep their memories and mood. Then, we aim to finish project proposal which containing important information about our project.  
+**Important Goal** is to get project approval from class teacher and class teacher assistant(TA).
 
 ## Features
 1. Project proposal.
