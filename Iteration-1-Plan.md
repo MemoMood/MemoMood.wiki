@@ -9,8 +9,27 @@ This iteration's goal is to brainstorm and create prototype of a web application
 ## Tasks
 1. Writing project proposal.
    * Description
+   * Screen Mockup
+   * Background
+   * Feature
+   * Major Risks
+   * Software Process
+   * Implementation Languages and Frameworks
+   * Process Components and Tools
+
+2. Setup project development plan
+3. Create organisation on Github and create Github repository.
 
 ## Evaluation Criteria
-1. 
+1. Project proposal is completed with containing essential and reasonable project information.
+2. 
 
 ## Retrospective
+### What went right?
+
+### What went wrong?
+
+### What has been learned?
+
+### Way to improve
+
