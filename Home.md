@@ -1,5 +1,6 @@
 Welcome to the MemoMood wiki!
 
+* [[Vision Statement]] 
 * [[User stories]]  
 * [[Development plan]]  
 * [[Risk]]  
