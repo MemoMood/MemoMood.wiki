@@ -1,4 +1,4 @@
-Welcome to the MemoMood wiki.
+Welcome to the MemoMood wiki.  
 All documentation of our project is here!
 
 * [[Vision Statement]] 
