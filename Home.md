@@ -1,5 +1,5 @@
 # Welcome to the MemoMood wiki.  
-All documentation of our project is here!
+All our project documentation and project development plan are here!
 
 * [[Vision Statement]] 
 * [[User stories]]  
