@@ -18,7 +18,10 @@ Our project is created to help users keep track of their mood and help them disc
 8. Users can see an average daily mood.
 9. Users can discover factors that influence and trigger a certain mood. (Mood factors feature)
 10. Users can export the data from the website.
+
 ## Privacy features
-1. Admin cannot access user diaries and moods.
+1. Protect user private data, mood, and memories by encrypt data in database.
+2. User can not access to other user data.
+
 ## Optional features
 1. Users can share their diary to other users only if the owner of the diary allows it.
