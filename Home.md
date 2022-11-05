@@ -2,6 +2,7 @@
 All our project documentation and project development plan are here!
 
 * [[Vision Statement]] 
+* [[Requirements]]
 * [[User stories]]  
 * [[Development plan]]  
 * [[Risk]]
