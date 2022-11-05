@@ -1,9 +1,12 @@
-Welcome to the MemoMood wiki!
+Welcome to the MemoMood wiki.
+All documentation of our project is here!
 
 * [[Vision Statement]] 
 * [[User stories]]  
 * [[Development plan]]  
-* [[Risk]]  
+* [[Risk]]
+* [[UML]]
+
 
 ## Iteration Plan
 * [[Iteration 1 Plan]] 
