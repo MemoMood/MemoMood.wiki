@@ -3,11 +3,13 @@ This iteration's goal is to implement a base for the web application, start a Dj
 
 ## Features
 1. User can set mood factor.
-   1. test
+2. User can set the place.
+3. User can set people with you.
+4. User can set a diary for time.
 
 
 ## Milestone
-1. 
+1. The application can receive the data that the user fill out.
 
 ## Tasks
 All tasks should be recorded on [Project Board for Iteration 3](https://github.com/orgs/MemoMood/projects/2/views/3). 
@@ -17,6 +19,7 @@ All tasks should be recorded on [Project Board for Iteration 3](https://github.c
 
 ## Evaluation Criteria
 1. Diary can keep data that the user inputs.
+2. On the index page, it can show the last 24 hour diary.
 
 ## Retrospective
 
