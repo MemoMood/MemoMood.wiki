@@ -24,7 +24,7 @@ All tasks should be recorded on [Project Board for Iteration 2](https://github.c
 * Successfully create Django project and main pages in website.
 
 ### What went wrong?
-* we have problem with communication and workflow.
+* We have problem with communication and workflow.
 
 ### What has been learned?
 * 
