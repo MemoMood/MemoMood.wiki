@@ -3,10 +3,10 @@ Important Goal is to create a system to authenticate users with oauth. Users wil
 ## Features
 1. User can register website.
 2. User can login to website with username and password.
-3. User can login to website with provider (Google, Github).
+3. User can login to website with providers (Google, Github).
 
 ## Milestone
-1. 
+1. The app can authenticate user with username-password and with providers.
 
 ## Tasks
 All tasks should be recorded on [Project Board for Iteration 4](https://github.com/orgs/MemoMood/projects/2/views/5).  
@@ -18,7 +18,8 @@ All tasks should be recorded on [Project Board for Iteration 4](https://github.c
 
 
 ## Evaluation Criteria
-1. 
+1. django-allauth can work properly
+2. User can register/login to website.
 
 ## Retrospective
 ### What went right?
