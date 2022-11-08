@@ -7,7 +7,7 @@ All our project documentation and project development plan are here!
 * [[Development plan]]  
 * [[Risk]]
 * [[UML]]
-* [Code Review]()
+* [Code Review Procedure and Checklist](https://docs.google.com/document/d/1ZM5xAR4MHHCXQzhUzTYd7OSmfYiRg2iKFbAQIG_9w_w/edit?usp=sharing)
 
 
 ## Iteration Plan
