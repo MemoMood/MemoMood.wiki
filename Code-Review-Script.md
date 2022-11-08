@@ -7,7 +7,7 @@
 * Code review checklist.
 * Code review script.
 
-|   |   |   |   |   |
+| **Step**  | **Activities**  | **Description**  |
 |---|---|---|---|---|
 |   |   |   |   |   |
 |   |   |   |   |   |
