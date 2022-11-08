@@ -13,7 +13,7 @@
 
 ### Correct (Step 2)
 * Find a solution to fix defects as a team and record it as fixed.
-* If the team cannot find a solution to fix the defects, open an issue on the github repository and give a full explanation of the issues. Record and tag issues as cannot find the solution.
+* If the team cannot find a solution to fix the defects, open an issue on the project Github repository and give a full explanation of the issues. Record and tag issues as cannot find the solution.
 
 ### Check (Step 3)
 * More defects are found.
@@ -27,5 +27,3 @@
 * All defects are fixed.
 * Completed code review checklist.
 * All reviewers have accepted the new version and understand fixed code.
-
-
