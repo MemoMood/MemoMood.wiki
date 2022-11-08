@@ -7,7 +7,8 @@ All our project documentation and project development plan are here!
 * [[Development plan]]  
 * [[Risk]]
 * [[UML]]
-* [[Code Review Procedure and Checklist]]
+* [[Code Review Script]]
+* [[Code Review Checklist]]
 
 ## Iteration Plan
 * [[Iteration 1 Plan]] 
