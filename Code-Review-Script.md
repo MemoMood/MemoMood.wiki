@@ -16,6 +16,6 @@
 * If the team cannot find a solution to fix the defects, open an issue on the github repository and give a full explanation of the issues. Record and tag issues as cannot find the solution.
 
 ### Check (Step 3)
-> More defects are found.
+a. More defects are found.
 
 
