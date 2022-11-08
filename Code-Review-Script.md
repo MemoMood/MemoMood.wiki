@@ -8,8 +8,8 @@
 * Code review script.
 
 | Step  | Activities | Description |
-|---    |---         |---          |
-|       |            |             |
-|       |            |             |
-|       |            |             |
+|   1   |    Review        |  *asdsad       *asdasd     |
+|   2   |     Correct      |             |
+|   3   |      Check      |             |
+
 
