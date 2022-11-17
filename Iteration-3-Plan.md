@@ -29,8 +29,8 @@ All tasks should be recorded on [Project Board for Iteration 3](https://github.c
 * 
 
 ### What has been learned?
-* 
+* Now, we think that our models work but in the future, it needs to be improve adjust according to the situation.
 
 ### Way to improve
-* 
+* Try to think overall of this program to think more models that need to have.
 
