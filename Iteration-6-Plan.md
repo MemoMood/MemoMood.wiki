@@ -1,5 +1,5 @@
 ## Goal
-Important Goal is to 
+Important Goal is we want user can view and download a file of they diary that they record in our web application.
 ## Features
 1. User can view a diary that they have recorded.
 2. User can download a diary that they have recorded in PDF format.
