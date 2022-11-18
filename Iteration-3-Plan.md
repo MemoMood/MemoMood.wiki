@@ -23,13 +23,13 @@ All tasks should be recorded on [Project Board for Iteration 3](https://github.c
 
 ## Retrospective
 ### What went right?
-* 
+* User can input data and model can used.
 
 ### What went wrong?
-* 
+* If we have a login feature, every user can see each other diary.
 
 ### What has been learned?
-* Now, we think that our models work but in the future, it needs to be improve adjust according to the situation.
+* Now, we think that our models work but in the future, it needs to be improve adjust according to the situation. In this case is we need to implement a new model for keep uer diary.
 
 ### Way to improve
 * Try to think overall of this program to think more models that need to have.
