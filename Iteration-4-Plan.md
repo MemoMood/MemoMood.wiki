@@ -23,14 +23,14 @@ All tasks should be recorded on [Project Board for Iteration 4](https://github.c
 
 ## Retrospective
 ### What went right?
-* 
+* User can login with oauth.
 
 ### What went wrong?
-* 
+* The application still can't connect with other features.
 
 ### What has been learned?
 * 
 
 ### Way to improve
-* 
+* We need to implement a new model to connect with user login.
 
