@@ -30,7 +30,7 @@
 # Milestones
 |Iteration | Milestone |
 |-- | -- |
-|1||
+|1|Main user stories written, domain model approved.|
 |2|The application can be run and have good navigation between pages.|
 |3|The application can receive the data that the user fill out.|
 |4|The app can authenticate user with username-password and with providers.|
