@@ -27,7 +27,7 @@ All tasks should be recorded on [Project Board for Iteration 2](https://github.c
 * We have problem with communication and workflow.
 
 ### What has been learned?
-* 
+* We learn how to use Django.
 
 ### Way to improve
-* 
+* We need to have a step of a workflow to have a smoothly work.
