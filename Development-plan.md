@@ -20,6 +20,12 @@
 ||User can see a top 3 of people with they of that mood.|
 |6|User can view a diary that they have recorded.|
 ||User can download a diary that they have recorded in PDF format.|
+|7|Fix minor bugs.|
+||Project deployment to cloud.|
+|8|Fix all reported defects.|
+||Implement optional feature.|
+
+
 
 # Milestones
 |Iteration | Milestone |
@@ -30,3 +36,5 @@
 |4|The app can authenticate user with username-password and with providers.|
 |5|The web application show a factor that influence a mood.|
 |6|Applications allow users to export data.|
+|7|Web application can run on the server and be able to be used.|
+|8|Web application work smoothly.|
