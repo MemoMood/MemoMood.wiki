@@ -23,18 +23,23 @@ All tasks should be recorded on [Project Board for Iteration 5](https://github.c
 
 
 ## Evaluation Criteria
-1. 
+1. Weather chart are show correctly.
+2. Sleep time chart are show correctly.
+3. Top3 of people and place are show correctly.
+4. Average of sleeping time are calculate correctly.
 
 ## Retrospective
 ### What went right?
-* 
+* Weather chart, Sleep time chart can show a graph.
+* Top 3 of people and place can show a list.
+* Average of sleeping time are show.
 
 ### What went wrong?
-* 
+* Every data get from all users.
 
 ### What has been learned?
-* 
+* We need to implement to get data from only the user.
 
 ### Way to improve
-* 
+* We will get data from only the user that login.
 
