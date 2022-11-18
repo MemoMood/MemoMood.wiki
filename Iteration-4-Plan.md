@@ -27,9 +27,10 @@ All tasks should be recorded on [Project Board for Iteration 4](https://github.c
 
 ### What went wrong?
 * The application still can't connect with other features.
+* Daily mood can't show only the user. It show everyone daily mood.
 
 ### What has been learned?
-* 
+* We learn that in daily mood should show only the user.
 
 ### Way to improve
 * We need to implement a new model to connect with user login.
