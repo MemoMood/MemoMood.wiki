@@ -24,7 +24,7 @@ All tasks should be recorded on [Project Board for Iteration 6](https://github.c
 * Sometimes if user input many mood or long text, it maybe overlap.
 
 ### What has been learned?
-* 
+* Using xhtml2pdf to export data into PDF fromat.
 
 ### Way to improve
 * 
