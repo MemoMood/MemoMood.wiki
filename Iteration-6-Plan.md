@@ -27,4 +27,4 @@ All tasks should be recorded on [Project Board for Iteration 6](https://github.c
 * Using xhtml2pdf to export data into PDF fromat.
 
 ### Way to improve
-* 
+* Limit the number of characters if the user enters more than the displayed limit, ignore the excess characters.
