@@ -6,7 +6,6 @@ All our project documentation and project development plan are here!
 * [[User stories]]  
 * [[Development plan]]  
 * [[Risk]]
-* [[UML]]
 * [[Code Review Script]]
 * [[Code Review Checklist]]
 
