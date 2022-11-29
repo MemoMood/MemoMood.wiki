@@ -1,7 +1,7 @@
 ## Goal
-Important Goal is to 
+Important Goal is to deploy web application to the public.
 ## Features
-1. 
+1. web application allow users by URL not only local.
 
 
 ## Milestone
@@ -15,17 +15,17 @@ All tasks should be recorded on [Project Board for Iteration 7](https://github.c
 
 
 ## Evaluation Criteria
-1. 
+1. Users can assess web application from URL.
 
 ## Retrospective
 ### What went right?
-* 
+*  The application can run on cloud server.
 
 ### What went wrong?
-* 
+*  We try to use several platforms to deploy application and some platforms are not suitable for us.
 
 ### What has been learned?
-* 
+* Learned to use Heroku deploy application successfully.
 
 ### Way to improve
-* 
+* Be careful and Check carefully what our app is suitable for before making a decision.
