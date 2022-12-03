@@ -15,7 +15,7 @@ All tasks should be recorded on [Project Board for Iteration 7](https://github.c
 
 
 ## Evaluation Criteria
-1. Users can assess web application from URL.
+1. Users can access web application from URL.
 
 ## Retrospective
 ### What went right?
